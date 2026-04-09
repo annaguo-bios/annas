@@ -1,0 +1,16 @@
+---
+title: ""
+output: 
+  github_document:
+    toc: true
+    number_sections: true
+always_allow_html: true
+---
+
+# Installation
+To install, run the following code in terminal:
+
+```{bash, eval = FALSE}
+# install the devtools package first if it's not yet installed
+devtools::install_github("annaguo-bios/annas")
+```
